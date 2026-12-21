@@ -1,6 +1,6 @@
 
-fun main() {
-    val name = "Kotlin"
+//fun main() {
+//    val name = "Kotlin"
 
 
     // FUNDAMENTAL OR PRIMITIVE DATATYPES
@@ -90,28 +90,186 @@ fun main() {
 //    }
 //
 
-    //TRY , CATCH , EXCEPTIONS
-
-    println("Enter a number:")
-    val input = readln()
-//    throw Exception("Dude what u passed here") // for throwing exceptions
-    val inputAsInteger = try{
-        input.toInt()
-    }catch (e: NumberFormatException){
-//    }catch (e: Exception){ // include all kinds of exceptions
-        0
-    } finally { // this piece definitely executed this finally bloc
-
-    }
 
 
 
+//    //TRY , CATCH , EXCEPTIONS
+//
+//    println("Enter a number:")
+//    val input = readln()
+////    throw Exception("Dude what u passed here") // for throwing exceptions
+//    val inputAsInteger = try{
+//        input.toInt()
+//    }catch (e: NumberFormatException){
+////    }catch (e: Exception){ // include all kinds of exceptions
+//        0
+//    } finally { // this piece definitely executed this finally bloc
+//
+//    }
 
 
 
 
+
+    // ARRAYS
+
+//    val input = readln()
+//    val inputAsInteger = input.toIntOrNull()
+//    val favoriteNumbers = intArrayOf(1,2,3,69)
+//    if(inputAsInteger != null && inputAsInteger in 0..favoriteNumbers.lastIndex){
+//        println("Your number is ${favoriteNumbers[inputAsInteger]}")
+//    }else{
+//        println("That index doesn't exist")
+//    }
+    //println(favoriteNumbers[3])
+
+
+
+
+
+    // LOOPS
+//
+//    println("How many numbers will you enter?")
+//    val amountOfNumbers = readln().toIntOrNull() ?: 0
+//    var i = 0
+////    var numbers = intArrayOf()
+//    var numbers = mutableListOf<Int>()
+//
+//
+//
+//    for (i in 0 until amountOfNumbers){
+//        println("Enter the number : ${i+1}")
+//        val number = readln().toIntOrNull() ?: continue
+//        numbers.add(number)
+//
+//    }
+//
+////    while (i < amountOfNumbers){
+////        println("Enter the number : ${i+1}")
+////        val number = readln().toIntOrNull() ?: continue
+//////        sum += number
+////        numbers.add(number)
+////        i++
+////    }
+//
+//    for (number in numbers){
+//        println(number)
+//    }
+//    println("The array or list is $numbers")
+//
+
+
+
+
+//    // ITERABLE STRING
+//    val input = readln()
+////    for (character in input) {
+////        println(character)
+////    }
+//    val reversed = reversed(stringToReverse = input)
+//
+//    println(reversed)
+//    if(input == reversed){
+//        println("Thats a palindrome")
+//    }
+//
+//
+//}
+//
+//fun reversed(stringToReverse: String): String{
+//    val finalString = buildString {
+//        for (i in stringToReverse.lastIndex downTo 0) {
+//            append(stringToReverse[i])
+//        }
+//    }
+////    println(finalString)
+//    return finalString
+//}
+
+
+
+
+fun main(){
+
+
+    // basic variable operation
+    val popcorn = 5 // read only variable , cant change value once given
+    var customers = 10 // mutable variable`
+
+    customers++
+    println(popcorn)
+    println(customers)
+
+
+    //string
+    val people = 20
+    println("There are $people people")
+
+    println("There are ${people+1} people")
+
+
+
+    //Basic Types
+    //Kotlin has ability to infer the type which is called type inference
+    var customers1 = 10
+
+    customers1 = 8 // suppose let's say some people left
+
+    customers1 = customers1 + 1 // Example of adding some
+    customers1 += 7
+    println(customers1)
+    //+= , -= , *= , /= , %= are augmented assignment operators
+
+
+    //Integers
+       //Basic types - Byte , Short , int , long
+        val year: Int = 2020
+        val amount: Long = 350_000_000
+
+    //Unsigned Integers
+       //Basic types - UByte , UShort , UInt , ULong
+        val score: UInt = 100u
+    //Floating point numbers
+       //Basic types - Float , Double
+        val currentTemp: Float = 24.5f
+        val price: Double = 20.5
+
+    //Boolean
+        var isEnabled: Boolean = true
+    //Characters
+        var separator: Char = ','
+    //String
+        var message: String = "Hello World"
+
+
+
+
+    //COLLECTIONS
+        //GROUPING DATA INTO STRUCTURES
+        //Lists - Ordered collections of items
+        // Sets - Unique unordered collections of items
+        // Maps - Sets of key-value pairs where keys are unique and map to only one value
+
+    //LISTS
+    //Read only lists
+    val readOnlyShapes = listOf("triangle" , "square" , "circle")
+    println(readOnlyShapes)
+
+    //Mutable list with explicit type declaration
+    val shapes: MutableList<String> = mutableListOf("triangle" , "square" , "circle")
+    print(shapes)
+
+
+    //To prevent unwanted modifications,
+    //we can create a read-only view of a mutable list by assigning it to a List:
+    //This is also called casting
+    val shapes1: MutableList<String> = mutableListOf("triangle", "square", "circle")
+    val shapesLocked: List<String> = shapes1
 
 
 }
+
+
+
 
 
