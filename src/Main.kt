@@ -267,6 +267,68 @@ fun main(){
     val shapesLocked: List<String> = shapes1
 
 
+
+
+    //SET
+    //Only unique and unordered
+    //Read only set
+    val readOnlyFruit = setOf("Apple" , "Orange" , "Cherry")
+
+    //Mutable set with explicit type declaration
+    val fruit: MutableSet<String> = mutableSetOf("Apple" , "Orange" , "Cherry")
+
+    println(fruit)
+    println(readOnlyFruit)
+
+    //To prevent unwanted modifications, we can
+    // create a read-only view of a mutable set by assigning it to a Set:
+    val fruit1: MutableSet<String> = mutableSetOf("apple", "banana", "cherry", "saba")
+    val fruitLocked: Set<String> = fruit1
+
+    //to get number of items in set using .count()
+    println("This set has ${readOnlyFruit.count()} items")
+
+    //to check if any item there in set using - in
+    println("banana" in readOnlyFruit)
+
+
+    //.add() and .remove() to add or remove items from a mutable set
+    fruit1.add("pineapple")
+    fruit1.remove("banana")
+    println(fruit1)
+
+
+
+
+    //MAP
+    //Maps store items as key-value pairs , we access the value by referencing the key
+    //Every key in a map must be unique for kotlin to understand what value user want to get
+    //Read only map , mapOf
+    //Mutable map , mutableMapOf
+
+    //Read-only map
+    val readOnlyJuiceMenu = mapOf("apple" to 100 , "kiwi" to 190 , "orange" to 100)
+    println(readOnlyJuiceMenu)
+
+    //Mutable map with explicit type declaration
+    val juiceMenu: MutableMap<String, Int> = mutableMapOf("apple" to 100 , "kiwi" to 190 , "orange" to 100)
+    println(juiceMenu)
+
+    //to asses a value in map
+    println("The value of apple juice is: ${readOnlyJuiceMenu["apple"]}")
+
+    //indexed access operator [] to add items to a mutable map:
+    juiceMenu["mango"] = 100
+
+    // to remove
+    juiceMenu.remove("orange")
+
+    //to count number of items in map
+    println("${readOnlyJuiceMenu.count()}")
+
+
+
+
 }
 
 
