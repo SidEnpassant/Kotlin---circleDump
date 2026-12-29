@@ -329,6 +329,58 @@ fun main(){
 
 
 
+
+    println("CONTROL FLOW STATEMENTS CODE START HERE")
+
+    //CONTROL FLOW IN KOTLIN
+
+    // IF & ELSE
+    val d: Int
+    val check = true
+
+    if (check){
+        d = 1
+    } else {
+       d = 2
+    }
+    println(d)
+
+    val a = 1
+    val b = 2
+
+    println(if(a > b) a else b)
+
+
+    // WHEN - when we have a conditiona expression with multiple branches
+    //To use when : Place the value we want to evaluate with parentheses
+    //            : Place the branches within curly braces
+    //            : Use -> in each branch to separate each check from the action to take if the check is successful
+
+    val obj = "Hello"
+
+    when (obj) {
+        //checks whether obj equals to "1"
+        "1" -> println("ONE")
+        "2" -> println("TWO")
+        "Hello" -> println("Greeting")
+        else -> println("Unknown")
+    }
+
+
+    val trafficLightState = "ty" // This can be "Green", "Yellow", or "Red"
+
+    val trafficAction = when {
+        trafficLightState == "Green" -> "Go"
+        trafficLightState == "Yellow" -> "Slow down"
+        trafficLightState == "Red" -> "Stop"
+        else -> "Malfunction"
+    }
+
+    println(trafficAction)
+    // Stop
+
+
+
 }
 
 
