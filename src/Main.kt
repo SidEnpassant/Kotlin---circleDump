@@ -381,6 +381,40 @@ fun main(){
 
 
 
+
+    //FOR LOOP
+
+    for(number in 1..5){
+        //number is the iterator and 1..5 is the range , like between 1 and 5
+        println(number)
+    }
+
+    val cakes = listOf("carrot" , "Cheese" , "chocolate")
+    for(cake in cakes){
+        println("Yummy , it's a $cake cake!")
+    }
+
+
+    //WHILE LOOP
+    var cakesEaten = 0
+    while (cakesEaten < 3) {
+        println("Eat a cake")
+        cakesEaten++
+    }
+
+
+
+    var cakesBaked = 0
+    while (cakesEaten < 3) {
+        println("Eat a cake")
+        cakesEaten++
+    }
+    do {
+        println("Bake a cake")
+        cakesBaked++
+    } while (cakesBaked < cakesEaten)
+
+
 }
 
 
